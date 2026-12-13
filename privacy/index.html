@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — Jotbill: Voice Invoice</title>
+<link rel="stylesheet" href="../style.css"></head><body><main>
+<nav><a href="../">Jotbill</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../support/">Support</a></nav>
+<h1>Privacy Policy</h1>
+<p><em>Last updated: December 13, 2026. Hosted at <a href="https://himekochen.github.io/invoicemaker-privacy/privacy/">https://himekochen.github.io/invoicemaker-privacy/privacy/</a></em></p>
+<p>Jotbill ("we", "us") helps you create invoices and estimates. This policy explains what we collect and why. Contact: <a href="mailto:austinchen819@gmail.com">austinchen819@gmail.com</a></p>
+<h2>The short version</h2>
+<ul>
+<li>No account. No sign-up.</li>
+<li>Your invoices, clients and business details stay on your device.</li>
+<li>If you use voice, your recording is sent to an AI service to turn it into an invoice draft. We do not store the audio or transcript by default.</li>
+<li>We do not access your contacts or location.</li>
+<li>You can export and delete your data in the app (we keep only an anonymous device ID and a free-use counter to prevent quota abuse).</li>
+</ul>
+<h2>What stays on your device</h2>
+<p>Invoices, estimates, client names, business profile, logo, tax settings and templates are saved locally on your iPhone. We do not receive them unless you send them yourself (for example by sharing a PDF).</p>
+<h2>Voice feature</h2>
+<p>When you press and hold the mic:</p>
+<ol>
+<li>The app asks for your agreement the first time, and for microphone permission.</li>
+<li>The recording (up to 40 seconds) is sent securely to our server.</li>
+<li>Our server passes the audio to a third-party AI service (Google Gemini) to understand what you said and extract invoice fields such as client, items, quantities and prices.</li>
+<li>The result comes back to your phone. All totals are calculated in the app.</li>
+</ol>
+<p>Audio and transcripts are <strong>not stored</strong> by default. If your device is offline, the recording is kept on your device only, for at most 7 days or until it is parsed or you delete it (up to 10 saved notes). "Delete all data" removes them. The request may also include a short list of your recent client names and frequent item names to improve accuracy. Our server keeps limited usage logs (such as time, success or failure, and how many voice uses you have left). These logs do not contain client names or amounts. The AI service processes the audio under its own terms; we do not allow it to be used for advertising. You can withdraw voice consent in Settings, after which no audio is sent.</p>
+<h2>Identifiers and usage</h2>
+<ul>
+<li><strong>Anonymous ID.</strong> We create a random ID for your installation to enforce usage limits and prevent abuse. It is not linked to your name or email.</li>
+<li><strong>Purchases.</strong> Subscriptions are handled by Apple and RevenueCat. RevenueCat receives your anonymous ID and purchase information (products, status, dates). We do not see your payment details.</li>
+<li><strong>Anonymous usage events.</strong> The app records only the events below, each with a random per-install ID and nothing else about you. They go to PostHog (US cloud); person profiles are off and no IP address is stored.</li>
+<ul>
+<li>app opened (once a day)</li>
+<li>voice recording started</li>
+<li>recording submitted (length in whole seconds; stopped manually or hit the 40-second limit; whether it came from the offline queue)</li>
+<li>recording discarded before sending (reason: cancelled, too short, interrupted, or microphone permission denied)</li>
+<li>parsing succeeded (document type invoice or estimate; number of missing fields; number of line items)</li>
+<li>parsing failed (a fixed reason code such as offline, timeout, rate limited, invalid audio, service unavailable, or quota used up)</li>
+<li>voice draft saved (how many fields you edited; document type)</li>
+<li>invoice or estimate exported (voice or manual; document type)</li>
+<li>paywall shown or closed (which entry point opened it)</li>
+<li>subscription purchased (which entry point; which of our three plans)</li>
+<li>free or plan voice quota used up</li>
+</ul>
+</ul>
+<p>  These events never include names, amounts, item descriptions, transcripts or audio, and we do not record which screens you visit. The "Share anonymous usage data" switch in Settings (on by default) turns all of this off. "Delete all data" resets the anonymous ID.</p>
+<ul>
+<li><strong>Crashes.</strong> We do not collect crash reports. Crashes are handled only by Apple's own reporting, which you control in iOS settings.</li>
+</ul>
+<h2>What we do not do</h2>
+<p>We do not sell your data. We do not use it to track you across other companies' apps. We do not read your contacts or location.</p>
+<h2>Sharing</h2>
+<p>Only with service providers needed to run the app: Google (AI parsing), RevenueCat (subscriptions), our hosting provider Supabase, and PostHog (US cloud) for anonymous usage event counts. We may disclose information if law requires.</p>
+<h2>Your choices</h2>
+<ul>
+<li>Export your data in Settings.</li>
+<li>Delete your data in Settings. This erases local data and the records we hold on our server for you (usage log, subscription mapping and any content), with one exception described under "What we keep after deletion".</li>
+<li>Withdraw voice consent or deny microphone access in Settings. Manual invoicing continues to work.</li>
+<li>Deleting the app removes local data. Server records are removed when you use Delete, or on request at <a href="mailto:austinchen819@gmail.com">austinchen819@gmail.com</a>.</li>
+</ul>
+<h2>What we keep after deletion</h2>
+<p>After you delete your data, our server keeps only two things: an opaque device identifier and a counter of how many free AI voice uses that device has used. We keep them solely to stop people from resetting the free quota by deleting or reinstalling the app (fraud and abuse prevention). The identifier is random, is not linked to your name, email or any contact details, and is not used for advertising or tracking. We keep the opaque device identifier and its free-use counter for as long as the app is available and review this periodically; email us and we will remove them earlier on request. To ask us to remove it sooner, email <a href="mailto:austinchen819@gmail.com">austinchen819@gmail.com</a>; note this may reset your free uses.</p>
+<h2>Retention</h2>
+<p>Server usage records are kept only as long as needed to run the service and prevent abuse, and are deleted when you use "Delete all data". Audio is not retained by default.</p>
+<h2>Children</h2>
+<p>Jotbill is not directed at children under 13 and we do not knowingly collect their data.</p>
+<h2>Tax and legal</h2>
+<p>Jotbill is not tax, legal or accounting advice. You enter your own tax names, rates and IDs.</p>
+<h2>Changes</h2>
+<p>We will update this page and its date if practices change.</p>
+<h2>Contact</h2>
+<p><a href="mailto:austinchen819@gmail.com">austinchen819@gmail.com</a></p>
+<footer>© Jotbill: Voice Invoice · <a href="mailto:austinchen819@gmail.com">austinchen819@gmail.com</a></footer>
+</main></body></html>

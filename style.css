@@ -1,0 +1,6 @@
+body{margin:0;font:17px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif;color:#1c1c1e;background:#fff}
+main{max-width:720px;margin:0 auto;padding:20px 18px 48px}
+nav{font-size:15px;margin-bottom:24px;color:#666}nav a{margin-right:6px}
+a{color:#0a64c8}h1{font-size:28px;line-height:1.2}h2{font-size:20px;margin-top:30px}
+li{margin:4px 0}footer{margin-top:40px;font-size:14px;color:#666;border-top:1px solid #ddd;padding-top:14px}
+@media(prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#6cb2ff}footer{border-color:#333}}
